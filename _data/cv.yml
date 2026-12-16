@@ -176,6 +176,7 @@ cv:
           - Photonic crystal fabrication
           - waveguide characterization
           - UV-photolithography
+          - Scanning near-field optical microscopy (SNOM)
           - Laser writing
           - spectrometer
           - picosecond and nanosecond laser
@@ -208,7 +209,9 @@ cv:
           - $\LaTeX$
           - Linux
           - Raspberry-Pi
-          - MS Office.
+          - MS Office
+          - Zotero
+          - Zettlr
           
     Languages:
       - name: English
