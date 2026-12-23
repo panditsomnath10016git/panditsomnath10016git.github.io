@@ -96,6 +96,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/flow/";
+            },},{id: "books-what-is-life",
+          title: 'What is Life?',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/what_is_life/";
             },},{id: "teachings-integrals-of-multivariable-functions-fossee",
           title: 'Integrals of Multivariable Functions | FOSSEE',
           description: "Before joining M.Sc., I worked as a FOSSEE summer fellow for two months under IIT Bombay. During this period I worked on creating illustrative notes to aid students with Integrals of Multivariable Functions.",
